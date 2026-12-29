@@ -1,0 +1,64 @@
+{
+  "contig_1_orf001": {
+    "orf_from": 100,
+    "orf_to": 960,
+    "orf_strand": "+",
+    "contig": "contig_1",
+    "ARO_accession": "3000026",
+    "ARO_name": "TEM-1",
+    "model_name": "TEM-1",
+    "model_type": "protein homolog model",
+    "best_identities": 100.0,
+    "percentage_length": 100.0,
+    "bit_score": 580.4,
+    "evalue": 1.2e-180,
+    "resistance_mechanism": "antibiotic inactivation",
+    "drug_class": {
+      "penam": ["ampicillin", "piperacillin"]
+    }
+  },
+  "contig_1_orf002": {
+    "orf_from": 1200,
+    "orf_to": 2076,
+    "orf_strand": "+",
+    "contig": "contig_1",
+    "ARO_accession": "3000450",
+    "ARO_name": "CTX-M-15",
+    "model_name": "CTX-M-15",
+    "model_type": "protein homolog model",
+    "best_identities": 100.0,
+    "percentage_length": 100.0,
+    "bit_score": 612.8,
+    "evalue": 3.4e-190,
+    "resistance_mechanism": "antibiotic inactivation",
+    "drug_class": {
+      "cephalosporin": ["ceftriaxone", "cefotaxime"]
+    }
+  },
+  "contig_2_orf001": {
+    "orf_from": 500,
+    "orf_to": 2500,
+    "orf_strand": "-",
+    "contig": "contig_2",
+    "ARO_accession": "3003305",
+    "ARO_name": "gyrA conferring resistance to fluoroquinolones",
+    "model_name": "Escherichia coli gyrA conferring resistance to fluoroquinolones",
+    "model_type": "protein variant model",
+    "best_identities": 99.89,
+    "percentage_length": 100.0,
+    "bit_score": 1820.5,
+    "evalue": 0.0,
+    "resistance_mechanism": "antibiotic target alteration",
+    "drug_class": {
+      "fluoroquinolone": ["ciprofloxacin", "levofloxacin"]
+    },
+    "snps": [
+      {
+        "position": 83,
+        "ref_aa": "S",
+        "alt_aa": "L",
+        "mutation": "S83L"
+      }
+    ]
+  }
+}

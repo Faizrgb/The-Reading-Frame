@@ -1,0 +1,4 @@
+Protein identifier	Contig id	Start	Stop	Strand	Gene symbol	Sequence name	Scope	Element type	Element subtype	Class	Subclass	Method	Target length	Reference sequence length	% Coverage of reference sequence	% Identity to reference sequence	Alignment length	Accession of closest sequence	Name of closest sequence	HMM id	HMM description
+WP_000027057.1	contig_1	100	960	+	blaTEM-1	beta-lactamase TEM-1	core	AMR	AMR	BETA-LACTAM	BETALACTAM	EXACTX	286	286	100.00	100.00	286	NG_050145.1	blaTEM-1	HMM0001	TEM family class A beta-lactamase
+WP_002208253.1	contig_1	1200	2076	+	blaCTX-M-15	extended-spectrum beta-lactamase CTX-M-15	core	AMR	AMR	BETA-LACTAM	CEPHALOSPORIN	EXACTX	291	291	100.00	100.00	291	NG_048898.1	blaCTX-M-15	HMM0002	CTX-M family class A beta-lactamase
+WP_000123456.1	contig_2	500	2500	-	gyrA_S83L	DNA gyrase subunit A S83L	core	POINT	POINT	FLUOROQUINOLONE	FLUOROQUINOLONE	POINTX	875	875	100.00	99.89	875	WP_000123456.1	gyrA	HMM0003	DNA gyrase subunit A

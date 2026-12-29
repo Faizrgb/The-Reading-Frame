@@ -1,0 +1,37 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+.neon
+
+# Python & databases
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.log
+*.bak
+
+# Node / Frontend build outputs
+node_modules/
+dist/
+dist-ssr/
+.output/
+.vinxi/
+.tanstack/
+.nitro/
+.wrangler/
+
+# Local runtime artifacts
+backend/storage/
+backend/reports/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

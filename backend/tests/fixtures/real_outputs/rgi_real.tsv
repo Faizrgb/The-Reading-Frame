@@ -1,0 +1,4 @@
+ORF_ID	Contig	Start	Stop	Orientation	Cut_Off	Pass_Bitscore	Best_Hit_Bitscore	Best_Hit_ARO	Best_Identities	ARO	Model_type	SNPs_in_Best_Hit_ARO	Other_SNPs	Drug Class	Resistance Mechanism	AMR Gene Family	Predicted_DNA	Predicted_Protein	CARD_Protein_Sequence	Percentage Length	ID	Model_ID	Nudge
+contig_1_1	contig_1	100	960	+	Perfect	580	580.4	TEM-1	100.00	3000026	protein homolog model	n/a	n/a	penam	antibiotic inactivation	TEM beta-lactamase	ATG...	MSI...	MSI...	100.00	orf1	101	False
+contig_1_2	contig_1	1200	2076	+	Perfect	612	612.8	CTX-M-15	100.00	3000450	protein homolog model	n/a	n/a	cephalosporin	antibiotic inactivation	CTX-M beta-lactamase	ATG...	MVT...	MVT...	100.00	orf2	102	False
+contig_2_1	contig_2	500	2500	-	Strict	1800	1820.5	Escherichia coli gyrA conferring resistance to fluoroquinolones	99.89	3003305	protein variant model	S83L	n/a	fluoroquinolone antibiotic	antibiotic target alteration	fluoroquinolone resistant gyrA	ATG...	MSD...	MSD...	100.00	orf3	103	False

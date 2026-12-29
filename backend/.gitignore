@@ -1,0 +1,27 @@
+# Homology V2 generated model and report storage (anchored to backend root)
+/storage/
+/storage/homology_v2/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local SQLite database, environment files, keys, and logs
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.bak
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.log
+
+.neon

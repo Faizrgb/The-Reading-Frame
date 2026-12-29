@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: reading_frame_backend
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_NAME=The Reading Frame
+      - APP_VERSION=2.0.0
+      - APP_ENV=production
+      - DEBUG=false
+      - DATABASE_URL=${DATABASE_URL:-sqlite+aiosqlite:////app/data/reading_frame.db}
+      - HOMOLOGY_V2_STORAGE_DIR=/app/storage/homology_v2
+      - AMR_API_KEY=${AMR_API_KEY:-}
+      - AMR_REQUIRE_AUTH_IN_PRODUCTION=${AMR_REQUIRE_AUTH_IN_PRODUCTION:-true}
+      - CORS_ORIGINS=["http://localhost:3000","http://127.0.0.1:3000"]
+    volumes:
+      - backend_data:/app/data
+      - homology_storage:/app/storage/homology_v2
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: reading_frame_frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000/api/v1
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  backend_data:
+  homology_storage:

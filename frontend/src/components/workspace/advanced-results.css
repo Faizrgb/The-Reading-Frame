@@ -1,0 +1,13 @@
+.composition-advanced > section { padding: 1rem; border-radius: .5rem; }
+.composition-advanced > section > div:first-child { margin-bottom: .75rem; }
+.composition-advanced dl > div { padding: .75rem; }
+.composition-advanced dl dd { overflow-wrap: anywhere; }
+.advanced-detail [data-state="open"][role="region"] { animation: composition-expand 180ms ease-out; }
+.advanced-detail [data-state="closed"][role="region"] { animation: composition-collapse 180ms ease-out; }
+.advanced-table thead { position: sticky; top: 0; z-index: 1; background: var(--card); }
+.advanced-table th { background: var(--muted); }
+@keyframes composition-expand { from { height: 0; opacity: 0; } to { height: var(--radix-accordion-content-height); opacity: 1; } }
+@keyframes composition-collapse { from { height: var(--radix-accordion-content-height); } to { height: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .composition-advanced *, .composition-advanced *::before, .composition-advanced *::after { animation: none !important; transition: none !important; }
+}

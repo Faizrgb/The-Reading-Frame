@@ -1,0 +1,45 @@
+{
+  "resfinder": {
+    "results": {
+      "Beta-lactam": {
+        "blaTEM-1B": {
+          "name": "blaTEM-1B",
+          "identity": 100.0,
+          "coverage": 100.0,
+          "contig": "contig_1",
+          "start": 100,
+          "end": 960,
+          "strand": "+",
+          "phenotype": "Ampicillin, Amoxicillin",
+          "accession": "AY458016"
+        },
+        "blaCTX-M-15": {
+          "name": "blaCTX-M-15",
+          "identity": 100.0,
+          "coverage": 100.0,
+          "contig": "contig_1",
+          "start": 1200,
+          "end": 2076,
+          "strand": "+",
+          "phenotype": "Ceftriaxone, Cefotaxime",
+          "accession": "AY044436"
+        }
+      }
+    }
+  },
+  "pointfinder": {
+    "results": {
+      "gyrA": {
+        "p.S83L": {
+          "point_gene": "gyrA",
+          "ref_aa": "S",
+          "var_aa": "L",
+          "pos": 83,
+          "mutation": "S83L",
+          "phenotype": "Ciprofloxacin, Nalidixic acid",
+          "accession": "NC_000913"
+        }
+      }
+    }
+  }
+}
