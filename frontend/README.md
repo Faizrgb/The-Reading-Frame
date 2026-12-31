@@ -2,7 +2,7 @@
 
 **A full-stack computational biology & bioinformatics web platform** for nucleotide sequence analysis, six-frame translation and ORF discovery, protein physicochemical & 3D homology modelling, and multi-database antimicrobial resistance (AMR) profiling.
 
-- **Live Web Application:** https://the-reading-frame.vercel.app/
+- **Live Web Application:** https://thereadingframe.in/
 - **Live API Documentation (OpenAPI / Swagger):** https://reading-frame-api-faiz.eastasia.cloudapp.azure.com/api/docs
 - **Backend Repository:** https://github.com/Faizrgb/the-reading-frame-backend
 
