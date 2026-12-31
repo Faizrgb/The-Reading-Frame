@@ -4,7 +4,7 @@
 
 ### Live Platform Links
 
-- **Launch Web Application:** https://the-reading-frame.vercel.app/
+- **Launch Web Application:** https://thereadingframe.in/
 - **Interactive API Documentation (OpenAPI / Swagger):** https://reading-frame-api-faiz.eastasia.cloudapp.azure.com/api/docs
 - **Live System Health Endpoint:** https://reading-frame-api-faiz.eastasia.cloudapp.azure.com/api/v1/system/health
 
@@ -60,7 +60,7 @@ The-Reading-Frame/
 User Browser
     │  HTTPS
     ▼
-Vercel Edge (https://the-reading-frame.vercel.app)
+Vercel Edge (https://thereadingframe.in)
     │  React 19 + TanStack Start + TypeScript + Tailwind CSS
     │  REST / JSON / PDF / ZIP over HTTPS
     ▼
