@@ -2,7 +2,7 @@
 
 **Production FastAPI & bioinformatics compute backend** powering **The Reading Frame V2** — a four-module computational biology platform for sequence analysis, six-frame translation, protein & 3D homology modelling, and multi-database antimicrobial resistance (AMR) profiling.
 
-- **Live Web Application:** https://the-reading-frame.vercel.app/
+- **Live Web Application:** https://thereadingframe.in/
 - **Live OpenAPI / Swagger Docs:** https://reading-frame-api-faiz.eastasia.cloudapp.azure.com/api/docs
 - **Health Check:** https://reading-frame-api-faiz.eastasia.cloudapp.azure.com/api/v1/system/health
 - **Frontend Repository:** https://github.com/Faizrgb/the-reading-frame-frontend
